@@ -27,6 +27,10 @@ A **sentinelsat cookbook** for Copernicus Sentinel search and download patterns.
 
 Earth-observation practitioners who fetch Sentinel imagery programmatically.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
