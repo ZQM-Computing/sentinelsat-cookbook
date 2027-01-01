@@ -31,6 +31,8 @@ Earth-observation practitioners who fetch Sentinel imagery programmatically.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For query design, download bookkeeping, and catalogue-compatibility checks, see [docs/search-and-download-workflow.md](docs/search-and-download-workflow.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
